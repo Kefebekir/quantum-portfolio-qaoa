@@ -1,8 +1,8 @@
 # Quantum Portfolio Optimization with QAOA
 
-I built this to teach myself how quantum optimization actually works on a real problem instead of just reading about it. It takes the classic Markowitz portfolio problem, rewrites it in a form a quantum computer can handle, and solves it with QAOA on real FTSE 100 data. Then it checks, honestly, whether the quantum approach was worth it.
+I built this to teach myself how quantum optimization actually works on a real problem instead of just reading about it. It takes the classic Markowitz portfolio problem, rewrites it in a form a quantum computer can handle, and solves it with QAOA on real FTSE 100 data. Then it checks whether the quantum approach was worth it.
 
-Short answer: at the sizes I could simulate, no. The project is mostly about understanding *why*, which turned out to be the interesting part.
+Short answer: at the sizes I could simulate, no. The project is mostly about understanding is *why*, which turned out to be the interesting part.
 
 ## The problem
 
